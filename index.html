@@ -2,23 +2,26 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Redirecting to Recruitment</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recruitment Redirect</title>
 
-  <meta http-equiv="refresh"
-        content="0;url=mailto:RECRUITMENTS@ALSHOROUK.NET">
+    <meta http-equiv="refresh"
+          content="0;url=mailto:recruitment@alshorouk.net">
 
-  <script>
-    window.location.replace(
-      "mailto:RECRUITMENTS@ALSHOROUK.NET"
-    );
-  </script>
+    <script>
+        window.onload = function () {
+            window.location.href =
+                "mailto:recruitment@alshorouk.net";
+        };
+    </script>
 </head>
+
 <body>
-  <p>Redirecting to Recruitment Email...</p>
-  <a href="mailto:RECRUITMENTS@ALSHOROUK.NET">
-    Click here if you are not redirected
-  </a>
+    <p>Redirecting to Recruitment Email...</p>
+
+    <a href="mailto:recruitment@alshorouk.net">
+        Click here to send an email
+    </a>
 </body>
 </html>
